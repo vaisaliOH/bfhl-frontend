@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "https://bfhl-backend.onrender.com/bfhl";
 const SAMPLE_INPUT = "A->B, A->C, B->D, C->E, F->G";
 
 function parseEdges(value) {
